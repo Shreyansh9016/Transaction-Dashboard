@@ -30,19 +30,35 @@ The objective of this project is to transform raw transactional data into action
 
 ---
 
-### Pivot Tables and Data Views
+### Total Revenue / Expense / Profit by Category
 <p align="center">
   <img width="90%" alt="Pivot 3" src="https://github.com/user-attachments/assets/b06be6d8-31fe-49c2-be31-b5f1809934f4" />
 </p>
+
+---
+
+### Total Revenue by Product
 <p align="center">
   <img width="85%" alt="Pivot 2" src="https://github.com/user-attachments/assets/c4081abd-7bc1-4744-943c-9658e2624d7d" />
 </p>
+
+---
+
+### Total Profit by Payment Method
 <p align="center">
   <img width="80%" alt="Pivot 1" src="https://github.com/user-attachments/assets/07ea49e6-367d-4215-9ff7-02f98f2dd3b2" />
 </p>
+
+---
+
+### Number of Transactions by Region
 <p align="center">
   <img width="90%" alt="Pivot 4" src="https://github.com/user-attachments/assets/4b868cb2-dc5e-4d7e-95aa-25eea7ee9297" />
 </p>
+
+---
+
+### Average Expense for Each Category
 <p align="center">
   <img width="85%" alt="Pivot 5" src="https://github.com/user-attachments/assets/cdb0a6bb-bb5d-4988-a5f1-8d30e5716037" />
 </p>
